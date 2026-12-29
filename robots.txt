@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://ryukonle.github.io/duerme-a-medida/sitemap.xml
