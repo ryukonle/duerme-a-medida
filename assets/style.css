@@ -149,6 +149,45 @@ section[id],[id]{scroll-margin-top:104px}
 .layer-info span{display:block;margin-top:3px;font-size:13.5px;line-height:1.45;color:#5d4232}
 .layer-hint{margin-top:9px;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.11em;text-transform:uppercase;font-weight:700;color:var(--terra)}
 @media(max-width:480px){.brand-monogram{width:40px;height:40px;flex-basis:40px}.brand-pill{padding:5px 10px}.layer-name{font-size:15px}}
+/* --- Ajuste móvil según capturas iPhone: cabecera compacta y tarjeta escaneable --- */
+.price{white-space:nowrap;letter-spacing:-.035em}
+@media(max-width:640px){
+  html{scroll-padding-top:66px}
+  section[id],[id]{scroll-margin-top:72px}
+  header{padding-top:env(safe-area-inset-top,0px)}
+  .nav{width:100%;max-width:none;margin:0;padding:8px 14px;justify-content:flex-start}
+  .logo{gap:9px;padding-left:0;font-size:20px;line-height:1;white-space:nowrap}
+  .logo img{width:40px;height:40px;flex:0 0 40px}
+  .logo>span{white-space:nowrap;overflow:visible}
+  .logo small{display:none}
+  .wrap{padding-inline:14px}
+  section{padding:36px 0}
+  .mcards{gap:16px}
+  .mcard{border-radius:28px}
+  .mcard-band{min-height:64px;padding:11px 16px;background:linear-gradient(115deg,var(--brand-color) 0%,#ffe3c2 92%)}
+  .brand-id{gap:9px}
+  .brand-monogram{width:40px;height:40px;flex-basis:40px;font-size:20px}
+  .brand-pill{font-size:12px;padding:6px 11px}
+  .band-kind{font-size:11px}
+  .mcard-body{padding:16px 16px 18px}
+  .mcard h3{font-size:30px}
+  .mcard-sub{font-size:14px;margin-top:5px;line-height:1.4}
+  .price-row{gap:2px 10px;margin:8px 0 2px}
+  .mcard .price{font-size:40px}
+  .mcard .old{font-size:13px}
+  .mattress-stage{margin:12px 0 14px;padding:12px 8px 10px;border-radius:22px}
+  .layer-render{width:100%;max-width:none}
+  .layer-info{min-height:0;margin-top:8px;padding:9px 12px;border-radius:14px}
+  .layer-info strong{font-size:16px}
+  .layer-info span{font-size:13.5px;line-height:1.4}
+  .layer-hint{margin-top:7px;font-size:10px;letter-spacing:.09em}
+  .chips{gap:8px}
+  .chip{padding:9px 10px;border-radius:15px}
+  .chip-v{font-size:13.5px}
+  .mcard .indicators{padding:12px 2px 2px;margin:8px 0 12px}
+  .ind-row{margin-top:10px;gap:4px}
+  .btn-store{padding:14px 18px;font-size:16px}
+}
 @media (prefers-reduced-motion: reduce){.layer:hover,.layer:focus,.layer.active{transform:none;filter:none}}
 @media (prefers-reduced-motion: reduce){
   html{scroll-behavior:auto}
