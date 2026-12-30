@@ -135,6 +135,7 @@ section[id],[id]{scroll-margin-top:104px}
 .mattress-line{width:min(360px,100%);height:auto;display:block;margin:0 auto}
 .mini-table .mattress-line{width:180px}
 .mattress-outline{fill:#fffdf9;stroke:#a68b72;stroke-width:1.2}
+.mattress-base{stroke:#e0d0bc;stroke-width:1;stroke-linecap:round}
 .mattress-seam{stroke:#d8c3ab;stroke-width:1;stroke-dasharray:1 5;stroke-linecap:round}
 .mattress-dim{stroke:#b7a08a;stroke-width:1}
 .mattress-dim-text{font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:600;fill:#8a7663}
